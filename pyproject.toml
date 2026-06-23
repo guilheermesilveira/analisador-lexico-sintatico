@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "c-lexical-syntax-analyzer"
+version = "0.1.0"
+description = "Analisador léxico e sintático simplificado para a linguagem C."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Projeto acadêmico" }]
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+c-analyzer = "c_analyzer.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
